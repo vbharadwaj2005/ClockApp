@@ -14,12 +14,7 @@ A modern clock application built with React Native and Expo, featuring alarms, t
 
 **Alarm System**
 - Text input for alarm times (HH:MM format)
-- Day selection for recurring alarms
-- Custom labels for each alarm
 - 3 dismiss actions: None, Math Problem, Memory Game
-- Vibration on/off setting
-- 5-minute snooze functionality
-- In-app alarm triggering with audio
 
 **Timer**
 - Editable display (HH:MM:SS format)
