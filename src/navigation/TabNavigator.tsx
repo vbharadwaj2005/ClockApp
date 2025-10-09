@@ -3,8 +3,6 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { clockColors } from '../styles/colors';
 import { globalStyles } from '../styles/globalStyles';
 import TabIcon from '../components/TabIcon';
-
-// Import screens (we'll create these next)
 import ClockScreen from '../screens/ClockScreen';
 import AlarmScreen from '../screens/AlarmScreen';
 import TimerScreen from '../screens/TimerScreen';

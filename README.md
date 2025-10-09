@@ -1,11 +1,16 @@
 # ClockApp
 A modern clock application built with React Native and Expo, featuring alarms, timer, and stopwatch functionality.
 
+<p align="center">
+  <img src="assets/Screenshot1.png" alt="Calculator" width="300" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/Screenshot2.png" alt="Converter" width="300" />
+</p>
+
 ## Features
 **Clock**
 - Digital display (default) with world time zones for 12 major cities
-- Analog clock option with smooth animations
-- Real-time updates
+- Analog clock option with Real-time updates
 
 **Alarm System**
 - Text input for alarm times (HH:MM format)
@@ -24,10 +29,3 @@ A modern clock application built with React Native and Expo, featuring alarms, t
 **Stopwatch**
 - Precision timing to 10 milliseconds
 - Lap time recording
-- Clean, large display
-
-## Design
-- Pure black and white monochromatic theme
-- Material 3 inspired design
-- Clean interface without unnecessary borders
-- Full scrolling capability on all pages

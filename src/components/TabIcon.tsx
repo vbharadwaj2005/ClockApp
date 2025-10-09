@@ -60,7 +60,7 @@ const TabIcon: React.FC<TabIconProps> = ({ name, focused, size = 24 }) => {
     <View style={{
       alignItems: 'center',
       justifyContent: 'center',
-      paddingTop: 6, // Move icons higher
+      paddingTop: 6,
       paddingBottom: 4,
       minHeight: 32,
     }}>

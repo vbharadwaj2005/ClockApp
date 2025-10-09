@@ -69,7 +69,7 @@ const AlarmDismissChallenge: React.FC<AlarmDismissChallengeProps> = ({
     if (alarm.action === 'memory' && showMemorySequence) {
       const timer = setTimeout(() => {
         setShowMemorySequence(false);
-      }, 3000); // Show sequence for 3 seconds
+      }, 3000);
       return () => clearTimeout(timer);
     }
   }, [alarm.action, showMemorySequence]);
